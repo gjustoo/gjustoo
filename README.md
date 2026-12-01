@@ -30,14 +30,14 @@ This incident will be reported.
 - **Certified Ethical Hacker (CEH)** — EC-Council
 - **AWS Certified Solutions Architect – Associate (SAA)** — Amazon Web Services
 
-## 🧪 What I'm up to
+## 🧪 What I'm working on
 
-- 🏠 **Homelab:** production, minus the SLA.
-- ⚔️ **Offensive & defensive security:** arguing with myself, professionally.
-- 🔍 **Digital forensics & malware analysis:** mostly on my own mistakes.
-- 📈 **Network monitoring & observability:** if it moves, it gets a dashboard.
-- 🧠 **Self-hosted knowledge & data ecosystem:** my memory, now with backups.
-- 🤖 **Local AI agents & automation:** spending hours to save minutes.
+- **Homelab:** building and maintaining my own infrastructure.
+- **Security:** exploring both the offensive and the defensive side.
+- **Forensics:** digital forensics and malware analysis.
+- **Observability:** monitoring my network and the systems on it.
+- **Personal data:** a self-hosted home for my knowledge and data.
+- **Local AI:** agents and automation.
 
 ## 🛠️ Technical Stack
 
