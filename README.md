@@ -1,10 +1,10 @@
-# Hi, I'm Gabriel 👋
+# Hi, I'm gjx00_ 👋
 
 Software Developer / Ethical Hacker based in Spain 🇪🇸
 
 ```console
 $ whoami
-gabriel — software developer, ethical hacker
+gjx00_ — software developer, ethical hacker
 
 $ cat /etc/motd
 I build things by day and break them by night.
@@ -18,7 +18,7 @@ self-hosted-infrastructure/
 ai-agents-and-local-ai/
 
 $ sudo make me a sandwich
-gabriel is not in the sudoers file.
+gjx00_ is not in the sudoers file.
 This incident will be reported.
 ```
 
